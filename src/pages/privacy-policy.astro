@@ -1,0 +1,173 @@
+---
+// Migrated from privacy-policy.html. Texts, links and images live in content/data/privacy-policy.json.
+import data from '../../content/data/privacy-policy.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/privacy-policy.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {"dir":"ltr"},
+    bodyAttrs: {"class":"bg-paper font-sans text-ink"},
+    styles: ["https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap","/theme-bridge.css"],
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script is:inline src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <style is:inline type="text/tailwindcss">
+  @theme {
+    --color-paper: #F2F2EF;
+    --color-ink: #0A0A0A;
+    --color-volt: #CBFF00;
+    --color-muted: #6E6E68;
+    --color-line: #0A0A0A;
+    --color-smoke: #E6E6E1;
+    --font-display: "Anton", Impact, sans-serif;
+    --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+</style>
+    <style is:inline>
+  html { scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; }
+  ::selection { background: #CBFF00; color: #0A0A0A; }
+  :focus-visible { outline: 3px solid #0A0A0A; outline-offset: 2px; }
+  footer :focus-visible { outline-color: #CBFF00; }
+  .doc h2 { scroll-margin-top: 100px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+  </Fragment>
+
+
+<a {...cms.field('link1', 'link', { class: "sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:border-2 focus:border-ink focus:bg-volt focus:px-4 focus:py-3 focus:font-mono focus:text-[11px] focus:font-bold focus:uppercase" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
+
+<header class="border-b-2 border-ink bg-paper">
+  <div class="mx-auto flex h-[72px] max-w-[1440px] items-center gap-3 px-4 sm:px-6">
+    <a href="/" class="flex items-end gap-2">
+      <span {...cms.field('text1', 'text', { class: "font-display text-[28px] leading-[0.8] tracking-[0.02em]" })}>{cms.text('text1')}</span>
+      <span class="mb-0.5 hidden border-l-2 border-ink pl-2 font-mono text-[8px] font-semibold uppercase leading-[1.2] tracking-[0.16em] text-muted sm:block"><span {...cms.field('text2', 'text')}>{cms.text('text2')}</span><br /><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span></span>
+    </a>
+    <nav class="ml-auto hidden items-center gap-5 md:flex" aria-label="Site">
+      <a {...cms.field('link2', 'link', { class: "font-mono text-[9px] font-semibold uppercase tracking-[0.14em] transition hover:text-muted" })}><span data-cms-text>{cms.text('link2.text')}</span></a>
+      <a aria-current="page" {...cms.field('link3', 'link', { class: "border-b-2 border-ink pb-0.5 font-mono text-[9px] font-bold uppercase tracking-[0.14em]" })}><span data-cms-text>{cms.text('link3.text')}</span></a>
+      <a {...cms.field('link4', 'link', { class: "font-mono text-[9px] font-semibold uppercase tracking-[0.14em] transition hover:text-muted" })}><span data-cms-text>{cms.text('link4.text')}</span></a>
+    </nav>
+    <a {...cms.field('link5', 'link', { class: "ml-auto flex items-center gap-2 border-2 border-ink bg-ink px-3.5 py-2.5 font-mono text-[9px] font-bold uppercase tracking-[0.14em] text-volt transition hover:bg-volt hover:text-ink md:ml-2" })}>
+      <i data-lucide="arrow-left" class="h-3.5 w-3.5"></i> <span data-cms-text>{cms.text('link5.text')}</span> </a>
+  </div>
+</header>
+
+<section class="border-b-2 border-ink bg-volt">
+  <div class="mx-auto max-w-[1440px] px-4 py-9 sm:px-6 lg:py-12">
+    <p {...cms.field('text4', 'text', { class: "font-mono text-[9px] font-semibold uppercase tracking-[0.24em]" })}>{cms.text('text4')}</p>
+    <h1 {...cms.field('text5', 'text', { class: "mt-2 font-display text-[52px] uppercase leading-[0.86] sm:text-[80px]" })}>{cms.text('text5')}</h1>
+    <p {...cms.field('text6', 'text', { class: "mt-4 font-mono text-[9px] uppercase tracking-[0.14em] text-ink/60" })}>{cms.text('text6')}</p>
+  </div>
+</section>
+
+<main id="doc" class="mx-auto max-w-[1440px] px-4 py-10 sm:px-6 lg:py-14">
+  <div class="grid gap-10 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-14">
+
+    <aside class="hidden lg:block">
+      <div class="sticky top-[96px] border-2 border-ink bg-white p-4">
+        <p {...cms.field('text7', 'text', { class: "font-mono text-[8.5px] font-semibold uppercase tracking-[0.2em] text-muted" })}>{cms.text('text7')}</p>
+        <nav class="mt-3 space-y-2 font-mono text-[9px] uppercase tracking-[0.06em]">
+          <a {...cms.field('link6', 'link', { class: "block py-0.5 transition hover:text-muted" })}><span data-cms-text>{cms.text('link6.text')}</span></a>
+          <a {...cms.field('link7', 'link', { class: "block py-0.5 transition hover:text-muted" })}><span data-cms-text>{cms.text('link7.text')}</span></a>
+          <a {...cms.field('link8', 'link', { class: "block py-0.5 transition hover:text-muted" })}><span data-cms-text>{cms.text('link8.text')}</span></a>
+          <a {...cms.field('link9', 'link', { class: "block py-0.5 transition hover:text-muted" })}><span data-cms-text>{cms.text('link9.text')}</span></a>
+          <a {...cms.field('link10', 'link', { class: "block py-0.5 transition hover:text-muted" })}><span data-cms-text>{cms.text('link10.text')}</span></a>
+          <a {...cms.field('link11', 'link', { class: "block py-0.5 transition hover:text-muted" })}><span data-cms-text>{cms.text('link11.text')}</span></a>
+          <a {...cms.field('link12', 'link', { class: "block py-0.5 transition hover:text-muted" })}><span data-cms-text>{cms.text('link12.text')}</span></a>
+          <a {...cms.field('link13', 'link', { class: "block py-0.5 transition hover:text-muted" })}><span data-cms-text>{cms.text('link13.text')}</span></a>
+          <a {...cms.field('link14', 'link', { class: "block py-0.5 font-bold transition hover:text-muted" })}><span data-cms-text>{cms.text('link14.text')}</span></a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="doc max-w-[760px]">
+      <p {...cms.field('text8', 'text', { class: "max-w-[62ch] text-[14px] leading-[1.8] text-ink/80" })}>{cms.text('text8')}</p>
+
+      <details class="mt-6 border-2 border-ink bg-white px-4 py-3 lg:hidden">
+        <summary {...cms.field('text9', 'text', { class: "cursor-pointer font-mono text-[10px] font-bold uppercase tracking-[0.14em]" })}>{cms.text('text9')}</summary>
+        <div class="mt-2 grid gap-1 font-mono text-[9px] uppercase tracking-[0.05em]">
+          <a {...cms.field('link15', 'link', { class: "py-1" })}><span data-cms-text>{cms.text('link15.text')}</span></a>
+          <a {...cms.field('link16', 'link', { class: "py-1" })}><span data-cms-text>{cms.text('link16.text')}</span></a>
+          <a {...cms.field('link17', 'link', { class: "py-1" })}><span data-cms-text>{cms.text('link17.text')}</span></a>
+          <a {...cms.field('link18', 'link', { class: "py-1" })}><span data-cms-text>{cms.text('link18.text')}</span></a>
+          <a {...cms.field('link19', 'link', { class: "py-1" })}><span data-cms-text>{cms.text('link19.text')}</span></a>
+          <a {...cms.field('link20', 'link', { class: "py-1" })}><span data-cms-text>{cms.text('link20.text')}</span></a>
+          <a {...cms.field('link21', 'link', { class: "py-1" })}><span data-cms-text>{cms.text('link21.text')}</span></a>
+          <a {...cms.field('link22', 'link', { class: "py-1" })}><span data-cms-text>{cms.text('link22.text')}</span></a>
+          <a {...cms.field('link23', 'link', { class: "py-1" })}><span data-cms-text>{cms.text('link23.text')}</span></a>
+        </div>
+      </details>
+
+      <h2 id="collect" {...cms.field('text10', 'text', { class: "mt-10 border-t-2 border-ink pt-6 font-display text-[26px] uppercase leading-none" })}>{cms.text('text10')}</h2>
+      <ul class="mt-4 space-y-2.5 text-[13px] leading-relaxed text-ink/80">
+        <li class="flex gap-2.5"><span class="mt-[7px] h-1.5 w-1.5 shrink-0 bg-ink"></span><span {...cms.field('text11', 'text')}>{cms.text('text11')}</span></li>
+        <li class="flex gap-2.5"><span class="mt-[7px] h-1.5 w-1.5 shrink-0 bg-ink"></span><span {...cms.field('text12', 'text')}>{cms.text('text12')}</span></li>
+        <li class="flex gap-2.5"><span class="mt-[7px] h-1.5 w-1.5 shrink-0 bg-ink"></span><span {...cms.field('text13', 'text')}>{cms.text('text13')}</span></li>
+        <li class="flex gap-2.5"><span class="mt-[7px] h-1.5 w-1.5 shrink-0 bg-ink"></span><span {...cms.field('text14', 'text')}>{cms.text('text14')}</span></li>
+      </ul>
+      <p {...cms.field('text15', 'text', { class: "mt-4 border-2 border-ink bg-white p-3 font-mono text-[9px] uppercase leading-relaxed tracking-[0.06em]" })}>{cms.text('text15')}</p>
+
+      <h2 id="use" {...cms.field('text16', 'text', { class: "mt-10 border-t-2 border-ink pt-6 font-display text-[26px] uppercase leading-none" })}>{cms.text('text16')}</h2>
+      <p {...cms.field('text17', 'text', { class: "mt-3 text-[13px] leading-[1.8] text-ink/80" })}>{cms.text('text17')}</p>
+
+      <h2 id="browser" {...cms.field('text18', 'text', { class: "mt-10 border-t-2 border-ink pt-6 font-display text-[26px] uppercase leading-none" })}>{cms.text('text18')}</h2>
+      <p {...cms.field('text19', 'text', { class: "mt-3 text-[13px] leading-[1.8] text-ink/80" })}>{cms.text('text19')}</p>
+
+      <h2 id="whatsapp" {...cms.field('text20', 'text', { class: "mt-10 border-t-2 border-ink pt-6 font-display text-[26px] uppercase leading-none" })}>{cms.text('text20')}</h2>
+      <p class="mt-3 text-[13px] leading-[1.8] text-ink/80"><span {...cms.field('text21', 'text')}>{cms.text('text21')}</span> <a {...cms.field('link24', 'link', { class: "underline decoration-ink underline-offset-4" })}><span data-cms-text>{cms.text('link24.text')}</span></a><span {...cms.field('text22', 'text')}>{cms.text('text22')}</span></p>
+
+      <h2 id="sharing" {...cms.field('text23', 'text', { class: "mt-10 border-t-2 border-ink pt-6 font-display text-[26px] uppercase leading-none" })}>{cms.text('text23')}</h2>
+      <p {...cms.field('text24', 'text', { class: "mt-3 text-[13px] leading-[1.8] text-ink/80" })}>{cms.text('text24')}</p>
+
+      <h2 id="retention" {...cms.field('text25', 'text', { class: "mt-10 border-t-2 border-ink pt-6 font-display text-[26px] uppercase leading-none" })}>{cms.text('text25')}</h2>
+      <p {...cms.field('text26', 'text', { class: "mt-3 text-[13px] leading-[1.8] text-ink/80" })}>{cms.text('text26')}</p>
+
+      <h2 id="rights" {...cms.field('text27', 'text', { class: "mt-10 border-t-2 border-ink pt-6 font-display text-[26px] uppercase leading-none" })}>{cms.text('text27')}</h2>
+      <p class="mt-3 text-[13px] leading-[1.8] text-ink/80"><span {...cms.field('text28', 'text')}>{cms.text('text28')}</span> <a {...cms.field('link25', 'link', { class: "underline decoration-ink underline-offset-4" })}><span data-cms-text>{cms.text('link25.text')}</span></a> <span {...cms.field('text29', 'text')}>{cms.text('text29')}</span> <a {...cms.field('link26', 'link', { class: "underline decoration-ink underline-offset-4" })}><span data-cms-text>{cms.text('link26.text')}</span></a>.</p>
+
+      <h2 id="security" {...cms.field('text30', 'text', { class: "mt-10 border-t-2 border-ink pt-6 font-display text-[26px] uppercase leading-none" })}>{cms.text('text30')}</h2>
+      <p {...cms.field('text31', 'text', { class: "mt-3 text-[13px] leading-[1.8] text-ink/80" })}>{cms.text('text31')}</p>
+
+      <h2 id="contact" {...cms.field('text32', 'text', { class: "mt-10 border-t-2 border-ink pt-6 font-display text-[26px] uppercase leading-none" })}>{cms.text('text32')}</h2>
+      <div class="mt-3 border-2 border-ink bg-white p-5">
+        <div class="space-y-2.5 font-mono text-[9.5px] uppercase tracking-[0.06em]">
+          <a {...cms.field('link27', 'link', { class: "flex items-center gap-2 hover:text-muted" })}><i data-lucide="message-circle" class="h-4 w-4"></i> <span data-cms-text>{cms.text('link27.text')}</span></a>
+          <a {...cms.field('link28', 'link', { class: "flex items-center gap-2 hover:text-muted" })}><i data-lucide="mail" class="h-4 w-4"></i> <span data-cms-text>{cms.text('link28.text')}</span></a>
+          <p class="flex items-start gap-2"><i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0"></i> <span {...cms.field('text33', 'text')}>{cms.text('text33')}</span></p>
+        </div>
+      </div>
+      <p class="mt-6 font-mono text-[9px] uppercase tracking-[0.08em] text-muted"><span {...cms.field('text34', 'text')}>{cms.text('text34')}</span> <a {...cms.field('link29', 'link', { class: "underline decoration-ink underline-offset-2 hover:text-ink" })}><span data-cms-text>{cms.text('link29.text')}</span></a>.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="border-t-2 border-ink bg-ink text-white">
+  <div class="mx-auto max-w-[1440px] px-4 py-7 sm:px-6">
+    <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+      <a {...cms.field('link30', 'link', { class: "font-display text-[26px] uppercase leading-none" })}><span data-cms-text>{cms.text('link30.text')}</span><span class="text-volt">.</span></a>
+      <nav class="flex flex-wrap gap-x-5 gap-y-2 font-mono text-[9px] uppercase tracking-[0.1em] text-white/60" aria-label="Footer">
+        <a {...cms.field('link31', 'link', { class: "transition hover:text-volt" })}><span data-cms-text>{cms.text('link31.text')}</span></a>
+        <a {...cms.field('link32', 'link', { class: "text-white" })}><span data-cms-text>{cms.text('link32.text')}</span></a>
+        <a {...cms.field('link33', 'link', { class: "transition hover:text-volt" })}><span data-cms-text>{cms.text('link33.text')}</span></a>
+        <a {...cms.field('link34', 'link', { class: "transition hover:text-volt" })}><span data-cms-text>{cms.text('link34.text')}</span></a>
+      </nav>
+    </div>
+    <p {...cms.field('text35', 'text', { class: "mt-5 border-t-2 border-white/15 pt-3 font-mono text-[8px] uppercase tracking-[0.12em] text-white/35" })}>{cms.text('text35')}</p>
+  </div>
+</footer>
+
+<script is:inline>lucide.createIcons();</script>
+
+
+
+</BaseLayout>

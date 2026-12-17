@@ -1,0 +1,689 @@
+---
+// Migrated from product.html. Texts, links and images live in content/data/product.json.
+import data from '../../content/data/product.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/product.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {"dir":"ltr"},
+    bodyAttrs: {"class":"bg-paper font-sans text-ink","id":"top"},
+    styles: ["https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap","/theme-bridge.css"],
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script is:inline src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <style is:inline type="text/tailwindcss">
+  @theme {
+    --color-paper: #F2F2EF;
+    --color-ink: #0A0A0A;
+    --color-volt: #CBFF00;
+    --color-muted: #6E6E68;
+    --color-line: #0A0A0A;
+    --color-smoke: #E6E6E1;
+    --color-sale: #E03A1E;
+    --color-ok: #0F7A3D;
+    --font-display: "Anton", Impact, sans-serif;
+    --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+</style>
+    <style is:inline>
+  html { scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; }
+  ::selection { background: #CBFF00; color: #0A0A0A; }
+  :focus-visible { outline: 3px solid #0A0A0A; outline-offset: 2px; }
+  footer :focus-visible, .focus-volt :focus-visible { outline-color: #CBFF00; }
+  .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  [data-wish][aria-pressed="true"] { background: #CBFF00; }
+  [data-wish][aria-pressed="true"] svg { fill: currentColor; }
+  .add-btn.is-added { background: #CBFF00 !important; color: #0A0A0A !important; }
+  #toast { transform: translate(-50%, 24px); opacity: 0; transition: transform .25s cubic-bezier(.2,.9,.3,1), opacity .25s ease; pointer-events: none; }
+  #toast.show { transform: translate(-50%, 0); opacity: 1; }
+  .swatch.is-active { outline: 2px solid #0A0A0A; outline-offset: 2px; }
+  .size-btn.is-active { background: #0A0A0A; color: #CBFF00; }
+  .tab-btn { border-bottom: 3px solid transparent; }
+  .tab-btn[aria-selected="true"] { border-color: #0A0A0A; }
+  #lightbox { opacity: 0; transition: opacity .15s ease; }
+  #lightbox.is-open { opacity: 1; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    #lightbox { transition: none; }
+    *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+  }
+</style>
+  </Fragment>
+
+
+<a {...cms.field('link1', 'link', { class: "sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:border-2 focus:border-ink focus:bg-volt focus:px-4 focus:py-3 focus:font-mono focus:text-[11px] focus:font-bold focus:uppercase focus:tracking-[0.14em]" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
+
+<div class="overflow-hidden border-b-2 border-ink bg-ink py-2 text-volt">
+  <div class="marquee flex w-max">
+    <div class="flex shrink-0 items-center gap-8 pr-8 font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em]">
+      <span {...cms.field('text1', 'text')}>{cms.text('text1')}</span><span class="text-white/40">✦</span>
+      <span {...cms.field('text2', 'text')}>{cms.text('text2')}</span><span class="text-white/40">✦</span>
+      <span {...cms.field('text3', 'text')}>{cms.text('text3')}</span><span class="text-white/40">✦</span>
+      <span {...cms.field('text4', 'text')}>{cms.text('text4')}</span><span class="text-white/40">✦</span>
+    </div>
+    <div class="flex shrink-0 items-center gap-8 pr-8 font-mono text-[9.5px] font-semibold uppercase tracking-[0.2em]" aria-hidden="true">
+      <span {...cms.field('text5', 'text')}>{cms.text('text5')}</span><span class="text-white/40">✦</span>
+      <span {...cms.field('text6', 'text')}>{cms.text('text6')}</span><span class="text-white/40">✦</span>
+      <span {...cms.field('text7', 'text')}>{cms.text('text7')}</span><span class="text-white/40">✦</span>
+      <span {...cms.field('text8', 'text')}>{cms.text('text8')}</span><span class="text-white/40">✦</span>
+    </div>
+  </div>
+</div>
+
+<header class="sticky top-0 z-50 border-b-2 border-ink bg-paper/95 backdrop-blur-sm">
+  <div class="mx-auto max-w-[1440px] px-4 sm:px-6">
+    <div class="flex h-[72px] items-center gap-3">
+      <a href="/" class="flex shrink-0 items-end gap-2">
+        <span {...cms.field('text9', 'text', { class: "font-display text-[28px] leading-[0.8] tracking-[0.02em] sm:text-[32px]" })}>{cms.text('text9')}</span>
+        <span class="mb-0.5 hidden border-l-2 border-ink pl-2 font-mono text-[8px] font-semibold uppercase leading-[1.2] tracking-[0.16em] text-muted sm:block"><span {...cms.field('text10', 'text')}>{cms.text('text10')}</span><br /><span {...cms.field('text11', 'text')}>{cms.text('text11')}</span></span>
+      </a>
+
+      <nav class="ml-5 hidden items-center gap-6 lg:flex" aria-label="Main">
+        <a {...cms.field('link2', 'link', { class: "font-mono text-[10px] font-semibold uppercase tracking-[0.16em] transition hover:text-muted" })}><span data-cms-text>{cms.text('link2.text')}</span></a>
+        <a {...cms.field('link3', 'link', { class: "font-mono text-[10px] font-semibold uppercase tracking-[0.16em] transition hover:text-muted" })}><span data-cms-text>{cms.text('link3.text')}</span></a>
+        <a {...cms.field('link4', 'link', { class: "font-mono text-[10px] font-semibold uppercase tracking-[0.16em] transition hover:text-muted" })}><span data-cms-text>{cms.text('link4.text')}</span></a>
+      </nav>
+
+      <div class="ml-auto flex items-center gap-2">
+        <a {...cms.field('link5', 'link', { class: "hidden items-center gap-2 border-2 border-ink bg-white px-3.5 py-2.5 font-mono text-[9px] font-bold uppercase tracking-[0.14em] transition hover:bg-volt sm:flex" })}>
+          <i data-lucide="arrow-left" class="h-3.5 w-3.5"></i> <span data-cms-text>{cms.text('link5.text')}</span> </a>
+        <a href="/#shop" aria-label="Back to shop" class="grid h-10 w-10 place-items-center border-2 border-ink bg-white transition hover:bg-volt sm:hidden">
+          <i data-lucide="arrow-left" class="h-4 w-4"></i>
+        </a>
+        <button type="button" id="wish-btn" aria-label="Saved items" class="relative grid h-10 w-10 place-items-center border-2 border-ink bg-white transition hover:bg-volt">
+          <i data-lucide="heart" class="h-4 w-4"></i>
+          <span data-wish-badge="" {...cms.field('text12', 'text', { class: "absolute -right-2 -top-2 hidden min-w-[18px] border-2 border-ink bg-volt px-1 text-center font-mono text-[9px] font-bold leading-[14px]" })}>{cms.text('text12')}</span>
+        </button>
+        <button type="button" id="cart-open" aria-label="Open bag" class="relative flex items-center gap-2 border-2 border-ink bg-ink px-3 py-2.5 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-volt transition hover:bg-volt hover:text-ink">
+          <i data-lucide="shopping-bag" class="h-4 w-4"></i>
+          <span {...cms.field('text13', 'text', { class: "hidden sm:inline" })}>{cms.text('text13')}</span>
+          <span id="cart-badge" {...cms.field('text14', 'text', { class: "absolute -right-2 -top-2 hidden min-w-[18px] border-2 border-ink bg-volt px-1 text-center font-mono text-[9px] font-bold leading-[14px] text-ink" })}>{cms.text('text14')}</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="border-b-2 border-ink bg-white">
+  <nav aria-label="Breadcrumb" class="mx-auto flex max-w-[1440px] items-center gap-2 overflow-x-auto px-4 py-2.5 font-mono text-[8.5px] uppercase tracking-[0.14em] text-muted no-scrollbar sm:px-6">
+    <a {...cms.field('link6', 'link', { class: "whitespace-nowrap transition hover:text-ink" })}><span data-cms-text>{cms.text('link6.text')}</span></a>
+    <span class="text-ink/30">/</span>
+    <a id="crumb-cat" {...cms.field('link7', 'link', { class: "whitespace-nowrap transition hover:text-ink" })}><span data-cms-text>{cms.text('link7.text')}</span></a>
+    <span class="text-ink/30">/</span>
+    <span id="crumb-title" {...cms.field('text15', 'text', { class: "truncate font-semibold text-ink" })}>{cms.text('text15')}</span>
+  </nav>
+</div>
+
+<main id="pdp" class="mx-auto max-w-[1440px] px-4 py-6 sm:px-6 lg:py-10">
+
+  <div id="pdp-notfound" class="hidden border-2 border-ink bg-white px-6 py-20 text-center">
+    <p {...cms.field('text16', 'text', { class: "font-display text-[34px] uppercase leading-none" })}>{cms.text('text16')}</p>
+    <p {...cms.field('text17', 'text', { class: "mt-2 font-mono text-[10px] uppercase tracking-[0.1em] text-muted" })}>{cms.text('text17')}</p>
+    <a {...cms.field('link8', 'link', { class: "mt-6 inline-flex items-center gap-2 border-2 border-ink bg-ink px-5 py-3 font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-volt transition hover:bg-volt hover:text-ink" })}> <span data-cms-text>{cms.text('link8.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i>
+    </a>
+  </div>
+
+  <div id="pdp-main" class="hidden">
+    <div class="grid gap-6 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-10">
+
+      
+      <div class="grid gap-3 sm:grid-cols-[80px_minmax(0,1fr)]">
+        <div class="order-2 flex gap-2 overflow-x-auto no-scrollbar sm:order-1 sm:flex-col sm:overflow-visible">
+          <button type="button" data-thumb="0" class="gallery-thumb h-[70px] w-[70px] shrink-0 overflow-hidden border-2 border-ink bg-smoke p-0 sm:h-[80px] sm:w-[80px]">
+            <img alt="" class="h-full w-full object-cover" />
+          </button>
+          <button type="button" data-thumb="1" class="gallery-thumb h-[70px] w-[70px] shrink-0 overflow-hidden border-2 border-ink/30 bg-smoke p-0 sm:h-[80px] sm:w-[80px]">
+            <img alt="" class="h-full w-full object-cover" />
+          </button>
+          <button type="button" data-thumb="2" class="gallery-thumb h-[70px] w-[70px] shrink-0 overflow-hidden border-2 border-ink/30 bg-smoke p-0 sm:h-[80px] sm:w-[80px]">
+            <img alt="" class="h-full w-full object-cover" />
+          </button>
+        </div>
+
+        <div class="group relative order-1 overflow-hidden border-2 border-ink bg-smoke sm:order-2 lg:max-h-[700px] lg:self-start">
+          <button type="button" id="open-viewer" class="block h-full w-full cursor-zoom-in" aria-label="Open image viewer">
+            <img id="pdp-img" src="" alt="" class="h-full min-h-[420px] w-full object-cover transition duration-500 group-hover:scale-[1.03] sm:min-h-[480px]" />
+          </button>
+          <span id="pdp-badge" class="absolute left-3 top-3 hidden border-2 border-ink px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-[0.12em]"></span>
+          <button type="button" id="pdp-wish" data-wish="p1" aria-pressed="false" aria-label="Save to wishlist" class="absolute right-3 top-3 grid h-10 w-10 place-items-center border-2 border-ink bg-white transition hover:bg-volt">
+            <i data-lucide="heart" class="h-4 w-4"></i>
+          </button>
+          <span {...cms.field('text18', 'text', { class: "pointer-events-none absolute bottom-3 left-3 border-2 border-ink bg-white px-2 py-1 font-mono text-[7.5px] uppercase tracking-[0.12em]" })}>{cms.text('text18')}</span>
+        </div>
+      </div>
+
+      
+      <div class="lg:sticky lg:top-[100px] lg:self-start">
+        <p id="pdp-brand" class="font-mono text-[9px] font-semibold uppercase tracking-[0.2em] text-muted"></p>
+        <h1 id="pdp-title" class="mt-2 font-display text-[40px] uppercase leading-[0.9] tracking-[0.01em] sm:text-[52px]"></h1>
+
+        <div class="mt-3 flex flex-wrap items-center gap-3 border-b-2 border-ink pb-3">
+          <span class="flex items-center gap-0.5">
+            <i data-lucide="star" class="h-3.5 w-3.5 fill-current"></i>
+            <i data-lucide="star" class="h-3.5 w-3.5 fill-current"></i>
+            <i data-lucide="star" class="h-3.5 w-3.5 fill-current"></i>
+            <i data-lucide="star" class="h-3.5 w-3.5 fill-current"></i>
+            <i data-lucide="star" class="h-3.5 w-3.5 fill-current"></i>
+          </span>
+          <span id="pdp-rating" class="font-mono text-[10px] font-semibold"></span>
+          <a id="pdp-reviews" href="#tab-reviews" class="font-mono text-[9px] uppercase tracking-[0.08em] text-muted underline decoration-ink/30 underline-offset-2 hover:text-ink"></a>
+          <span id="pdp-stock" class="ml-auto border-2 border-ink px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-[0.1em]"></span>
+        </div>
+
+        <div class="mt-4 flex flex-wrap items-baseline gap-3">
+          <span id="pdp-price" class="font-display text-[40px] leading-none tracking-[0.01em]"></span>
+          <span id="pdp-old" class="font-mono text-[13px] text-muted line-through"></span>
+          <span id="pdp-off" class="border-2 border-ink bg-volt px-2 py-0.5 font-mono text-[8px] font-bold uppercase tracking-[0.1em]"></span>
+        </div>
+
+        <p id="pdp-desc" class="mt-4 max-w-[48ch] text-[13px] leading-relaxed text-ink/75"></p>
+
+        <div id="pdp-sizes-wrap" class="mt-6 hidden">
+          <div class="flex items-center justify-between">
+            <p {...cms.field('text19', 'text', { class: "font-mono text-[9px] font-semibold uppercase tracking-[0.16em] text-muted" })}>{cms.text('text19')}</p>
+            <a {...cms.field('link9', 'link', { class: "font-mono text-[8px] uppercase tracking-[0.1em] underline decoration-ink/30 underline-offset-2 hover:text-ink" })}><span data-cms-text>{cms.text('link9.text')}</span></a>
+          </div>
+          <div id="pdp-sizes" class="mt-2 flex flex-wrap gap-2"></div>
+        </div>
+
+        <div id="pdp-colors-wrap" class="mt-5 hidden">
+          <p class="font-mono text-[9px] font-semibold uppercase tracking-[0.16em] text-muted"><span {...cms.field('text20', 'text')}>{cms.text('text20')}</span> <span id="pdp-color-name" class="text-ink"></span></p>
+          <div id="pdp-colors" class="mt-2 flex flex-wrap items-center gap-2"></div>
+        </div>
+
+        <div class="mt-6 flex items-stretch gap-2">
+          <div class="flex items-stretch border-2 border-ink bg-white">
+            <button type="button" id="qty-dec" aria-label="Decrease quantity" class="grid h-11 w-10 place-items-center transition hover:bg-ink hover:text-volt"><i data-lucide="minus" class="h-4 w-4"></i></button>
+            <span id="qty-value" aria-live="polite" {...cms.field('text21', 'text', { class: "grid w-10 place-items-center border-x-2 border-ink font-mono text-[13px] font-semibold" })}>{cms.text('text21')}</span>
+            <button type="button" id="qty-inc" aria-label="Increase quantity" class="grid h-11 w-10 place-items-center transition hover:bg-ink hover:text-volt"><i data-lucide="plus" class="h-4 w-4"></i></button>
+          </div>
+          <button type="button" id="add-to-bag" class="flex h-11 flex-1 items-center justify-center gap-2 border-2 border-ink bg-ink px-4 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-volt transition hover:bg-volt hover:text-ink">
+            <i data-lucide="shopping-bag" class="h-4 w-4"></i> <span {...cms.field('text22', 'text')}>{cms.text('text22')}</span> </button>
+        </div>
+        <button type="button" id="buy-now" class="mt-2 flex w-full items-center justify-center gap-2 border-2 border-ink bg-volt py-3 font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-ink transition hover:bg-ink hover:text-volt"> <span {...cms.field('text23', 'text')}>{cms.text('text23')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i>
+        </button>
+
+        <div class="mt-6 border-2 border-ink bg-white p-4">
+          <div class="flex items-start gap-3 border-b-2 border-ink/15 pb-3">
+            <i data-lucide="truck" class="mt-0.5 h-4 w-4 shrink-0"></i>
+            <div>
+              <p class="font-mono text-[9px] font-bold uppercase tracking-[0.1em]"><span {...cms.field('text24', 'text')}>{cms.text('text24')}</span> <span id="pdp-date"></span></p>
+              <p {...cms.field('text25', 'text', { class: "mt-1 font-mono text-[8px] uppercase leading-relaxed tracking-[0.06em] text-muted" })}>{cms.text('text25')}</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 border-b-2 border-ink/15 py-3">
+            <i data-lucide="banknote" class="mt-0.5 h-4 w-4 shrink-0"></i>
+            <div>
+              <p {...cms.field('text26', 'text', { class: "font-mono text-[9px] font-bold uppercase tracking-[0.1em]" })}>{cms.text('text26')}</p>
+              <p {...cms.field('text27', 'text', { class: "mt-1 font-mono text-[8px] uppercase leading-relaxed tracking-[0.06em] text-muted" })}>{cms.text('text27')}</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 pt-3">
+            <i data-lucide="rotate-ccw" class="mt-0.5 h-4 w-4 shrink-0"></i>
+            <div>
+              <p {...cms.field('text28', 'text', { class: "font-mono text-[9px] font-bold uppercase tracking-[0.1em]" })}>{cms.text('text28')}</p>
+              <p {...cms.field('text29', 'text', { class: "mt-1 font-mono text-[8px] uppercase leading-relaxed tracking-[0.06em] text-muted" })}>{cms.text('text29')}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <section class="mt-12 border-t-2 border-ink pt-6" aria-label="Product information">
+      <div class="flex gap-5 overflow-x-auto no-scrollbar" role="tablist">
+        <button type="button" role="tab" id="tab-btn-details" aria-controls="tab-details" aria-selected="true" data-tab="tab-details" {...cms.field('text30', 'text', { class: "tab-btn shrink-0 pb-2.5 font-mono text-[10px] font-bold uppercase tracking-[0.14em]" })}>{cms.text('text30')}</button>
+        <button type="button" role="tab" id="tab-btn-specs" aria-controls="tab-specs" aria-selected="false" data-tab="tab-specs" {...cms.field('text31', 'text', { class: "tab-btn shrink-0 pb-2.5 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-muted" })}>{cms.text('text31')}</button>
+        <button type="button" role="tab" id="tab-btn-reviews" aria-controls="tab-reviews" aria-selected="false" data-tab="tab-reviews" class="tab-btn shrink-0 pb-2.5 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-muted"><span {...cms.field('text32', 'text')}>{cms.text('text32')}</span> <span id="tab-review-count" class="text-muted"></span></button>
+        <button type="button" role="tab" id="tab-btn-ship" aria-controls="tab-ship" aria-selected="false" data-tab="tab-ship" {...cms.field('text33', 'text', { class: "tab-btn shrink-0 pb-2.5 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-muted" })}>{cms.text('text33')}</button>
+      </div>
+
+      <div id="tab-details" role="tabpanel" aria-labelledby="tab-btn-details" class="grid gap-6 py-7 lg:grid-cols-[minmax(0,1fr)_300px]">
+        <div>
+          <p id="pdp-long-desc" class="max-w-[66ch] text-[13.5px] leading-[1.8] text-ink/80"></p>
+          <p {...cms.field('text34', 'text', { class: "mt-6 font-mono text-[9px] font-semibold uppercase tracking-[0.18em] text-muted" })}>{cms.text('text34')}</p>
+          <ul id="pdp-highlights" class="mt-2 space-y-2 text-[13px] text-ink/80"></ul>
+        </div>
+        <div class="border-2 border-ink bg-white p-4">
+          <p {...cms.field('text35', 'text', { class: "font-mono text-[9px] font-semibold uppercase tracking-[0.16em] text-muted" })}>{cms.text('text35')}</p>
+          <dl id="pdp-glance" class="mt-2.5 space-y-2 font-mono text-[9.5px] uppercase tracking-[0.04em]"></dl>
+        </div>
+      </div>
+
+      <div id="tab-specs" role="tabpanel" aria-labelledby="tab-btn-specs" class="hidden py-7">
+        <div class="max-w-[720px] overflow-x-auto border-2 border-ink bg-white">
+          <table class="w-full text-left text-[12px]">
+            <tbody id="pdp-specs"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="tab-reviews" role="tabpanel" aria-labelledby="tab-btn-reviews" class="hidden py-7">
+        <div class="grid gap-6 lg:grid-cols-[220px_minmax(0,1fr)]">
+          <div>
+            <p class="font-display text-[46px] leading-none" id="rev-score"></p>
+            <div class="mt-1 flex gap-0.5">
+              <i data-lucide="star" class="h-3.5 w-3.5 fill-current"></i><i data-lucide="star" class="h-3.5 w-3.5 fill-current"></i><i data-lucide="star" class="h-3.5 w-3.5 fill-current"></i><i data-lucide="star" class="h-3.5 w-3.5 fill-current"></i><i data-lucide="star" class="h-3.5 w-3.5 fill-current"></i>
+            </div>
+            <p id="rev-count" class="mt-1 font-mono text-[9px] uppercase tracking-[0.08em] text-muted"></p>
+            <button type="button" id="pdp-write-review" {...cms.field('text36', 'text', { class: "mt-4 w-full border-2 border-ink bg-white py-2.5 font-mono text-[9px] font-bold uppercase tracking-[0.14em] transition hover:bg-volt" })}>{cms.text('text36')}</button>
+          </div>
+          <div id="pdp-review-list" class="grid gap-3 sm:grid-cols-2"></div>
+        </div>
+      </div>
+
+      <div id="tab-ship" role="tabpanel" aria-labelledby="tab-btn-ship" class="hidden py-7">
+        <div class="grid gap-3 sm:grid-cols-3">
+          <div class="border-2 border-ink bg-white p-4">
+            <p {...cms.field('text37', 'text', { class: "font-mono text-[9px] font-bold uppercase tracking-[0.14em]" })}>{cms.text('text37')}</p>
+            <p {...cms.field('text38', 'text', { class: "mt-2 font-mono text-[8.5px] uppercase leading-relaxed tracking-[0.05em] text-muted" })}>{cms.text('text38')}</p>
+          </div>
+          <div class="border-2 border-ink bg-white p-4">
+            <p {...cms.field('text39', 'text', { class: "font-mono text-[9px] font-bold uppercase tracking-[0.14em]" })}>{cms.text('text39')}</p>
+            <p {...cms.field('text40', 'text', { class: "mt-2 font-mono text-[8.5px] uppercase leading-relaxed tracking-[0.05em] text-muted" })}>{cms.text('text40')}</p>
+          </div>
+          <div class="border-2 border-ink bg-white p-4">
+            <p {...cms.field('text41', 'text', { class: "font-mono text-[9px] font-bold uppercase tracking-[0.14em]" })}>{cms.text('text41')}</p>
+            <p {...cms.field('text42', 'text', { class: "mt-2 font-mono text-[8.5px] uppercase leading-relaxed tracking-[0.05em] text-muted" })}>{cms.text('text42')}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="mt-12 border-t-2 border-ink pt-7">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <h2 {...cms.field('text43', 'text', { class: "font-display text-[32px] uppercase leading-none sm:text-[40px]" })}>{cms.text('text43')}</h2>
+        <a {...cms.field('link10', 'link', { class: "font-mono text-[9px] font-bold uppercase tracking-[0.14em] underline decoration-ink underline-offset-4 transition hover:text-muted" })}><span data-cms-text>{cms.text('link10.text')}</span></a>
+      </div>
+      <div id="related-grid" class="mt-5 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="border-t-2 border-ink bg-ink text-white">
+  <div class="mx-auto max-w-[1440px] px-4 py-8 sm:px-6">
+    <div class="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+      <a {...cms.field('link11', 'link', { class: "font-display text-[28px] uppercase leading-none" })}><span data-cms-text>{cms.text('link11.text')}</span><span class="text-volt">.</span></a>
+      <nav class="flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[9px] uppercase tracking-[0.1em] text-white/60" aria-label="Footer">
+        <a {...cms.field('link12', 'link', { class: "transition hover:text-volt" })}><span data-cms-text>{cms.text('link12.text')}</span></a>
+        <a {...cms.field('link13', 'link', { class: "transition hover:text-volt" })}><span data-cms-text>{cms.text('link13.text')}</span></a>
+        <a {...cms.field('link14', 'link', { class: "transition hover:text-volt" })}><span data-cms-text>{cms.text('link14.text')}</span></a>
+        <a {...cms.field('link15', 'link', { class: "transition hover:text-volt" })}><span data-cms-text>{cms.text('link15.text')}</span></a>
+      </nav>
+    </div>
+    <p {...cms.field('text44', 'text', { class: "mt-6 border-t-2 border-white/15 pt-4 font-mono text-[8px] uppercase tracking-[0.12em] text-white/35" })}>{cms.text('text44')}</p>
+  </div>
+</footer>
+
+<div id="lightbox" class="fixed inset-0 z-[96] hidden bg-ink/95" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+  <div class="flex h-full flex-col">
+    <div class="flex items-center justify-between border-b-2 border-white/20 px-4 py-3">
+      <p id="lb-caption" class="font-mono text-[9px] uppercase tracking-[0.14em] text-white/60"></p>
+      <button type="button" id="lb-close" aria-label="Close image viewer" class="grid h-9 w-9 place-items-center border-2 border-white/40 text-white transition hover:border-volt hover:bg-volt hover:text-ink">
+        <i data-lucide="x" class="h-4 w-4"></i>
+      </button>
+    </div>
+    <div class="flex flex-1 items-center justify-center p-3 sm:p-8">
+      <img id="lb-img" src="" alt="" class="max-h-full max-w-full object-contain" />
+    </div>
+  </div>
+</div>
+
+<div id="scrim" class="fixed inset-0 z-[70] hidden bg-ink/60"></div>
+
+<aside id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true" class="fixed inset-y-0 right-0 z-[80] flex w-full max-w-[420px] translate-x-full flex-col border-l-2 border-ink bg-white transition-transform duration-300 ease-out">
+  <div class="flex items-center justify-between border-b-2 border-ink bg-ink px-5 py-4 text-white">
+    <h2 id="cart-title" class="font-display text-[26px] uppercase leading-none"><span {...cms.field('text45', 'text')}>{cms.text('text45')}</span> <span id="cart-title-count" {...cms.field('text46', 'text', { class: "font-mono text-[12px] tracking-normal text-volt" })}>{cms.text('text46')}</span></h2>
+    <button type="button" id="cart-close" aria-label="Close bag" class="grid h-9 w-9 place-items-center border-2 border-white transition hover:border-volt hover:bg-volt hover:text-ink">
+      <i data-lucide="x" class="h-4 w-4"></i>
+    </button>
+  </div>
+  <div class="border-b-2 border-ink px-5 py-3">
+    <p id="ship-msg" {...cms.field('text47', 'text', { class: "font-mono text-[8.5px] uppercase tracking-[0.08em] text-muted" })}>{cms.text('text47')}</p>
+  </div>
+  <div id="cart-items" class="flex-1 overflow-y-auto px-5 py-4"></div>
+  <div id="cart-footer" class="border-t-2 border-ink bg-paper px-5 py-4">
+    <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.1em]">
+      <span {...cms.field('text48', 'text', { class: "text-muted" })}>{cms.text('text48')}</span>
+      <span id="cart-subtotal" {...cms.field('text49', 'text', { class: "font-display text-[24px] leading-none" })}>{cms.text('text49')}</span>
+    </div>
+    <p {...cms.field('text50', 'text', { class: "mt-1.5 font-mono text-[8.5px] uppercase tracking-[0.06em] text-muted" })}>{cms.text('text50')}</p>
+    <button type="button" id="checkout" class="mt-4 flex w-full items-center justify-center gap-2 border-2 border-ink bg-ink py-3.5 font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-volt transition hover:bg-volt hover:text-ink"> <span {...cms.field('text51', 'text')}>{cms.text('text51')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i>
+    </button>
+    <p {...cms.field('text52', 'text', { class: "mt-2.5 text-center font-mono text-[8px] uppercase tracking-[0.1em] text-muted" })}>{cms.text('text52')}</p>
+  </div>
+</aside>
+
+<div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 z-[90] flex max-w-[90vw] items-center gap-2 border-2 border-ink bg-volt px-4 py-2.5 font-mono text-[10px] font-bold uppercase tracking-[0.08em] text-ink shadow-[4px_4px_0_0_#0A0A0A]"></div>
+
+<script is:inline src="/js/data.js"></script>
+<script is:inline src="/js/store.js"></script>
+<script is:inline src="/js/checkout.js"></script>
+<script is:inline>
+const $ = sel => document.querySelector(sel);
+const $$ = sel => Array.from(document.querySelectorAll(sel));
+const money = window.Shopkhana.money;
+const toast = window.Shopkhana.toast;
+const CATEGORY_LABELS = window.CATEGORY_LABELS;
+
+const productId = new URLSearchParams(location.search).get('id') || 'p1';
+const product = window.PRODUCTS.find(p => p.id === productId) || null;
+
+let galleryImages = [];
+let activeImage = 0;
+let selectedSize = '';
+let selectedColor = '';
+let qty = 1;
+
+/* cart drawer */
+const cartDrawer = $('#cart-drawer');
+const scrim = $('#scrim');
+let cartTimer;
+
+function openCart() {
+  clearTimeout(cartTimer);
+  cartDrawer.classList.remove('hidden');
+  scrim.classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+  void cartDrawer.offsetWidth;
+  cartDrawer.classList.remove('translate-x-full');
+  cartDrawer.setAttribute('aria-hidden', 'false');
+}
+function closeCart() {
+  cartDrawer.classList.add('translate-x-full');
+  cartDrawer.setAttribute('aria-hidden', 'true');
+  scrim.classList.add('hidden');
+  document.body.style.overflow = '';
+  clearTimeout(cartTimer);
+  cartTimer = setTimeout(() => {
+    if (cartDrawer.getAttribute('aria-hidden') === 'true') cartDrawer.classList.add('hidden');
+  }, 300);
+}
+$('#cart-open').addEventListener('click', openCart);
+$('#cart-close').addEventListener('click', closeCart);
+scrim.addEventListener('click', closeCart);
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    closeCart();
+    closeLightbox();
+  }
+});
+
+$('#wish-btn').addEventListener('click', () => {
+  toast(window.Shopkhana.isSaved(productId) ? 'This piece is in your saved list' : 'Tap the heart on the product to save it');
+});
+
+/* lightbox */
+const lightbox = $('#lightbox');
+let lastFocus = null;
+
+function openLightbox(index) {
+  lastFocus = document.activeElement;
+  $('#lb-img').src = galleryImages[index || activeImage];
+  $('#lb-img').alt = product ? product.title : '';
+  $('#lb-caption').textContent = product ? product.title + ' / shot ' + ((index || activeImage) + 1) : '';
+  lightbox.classList.remove('hidden');
+  lightbox.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  requestAnimationFrame(() => {
+    lightbox.classList.add('is-open');
+    $('#lb-close').focus({ preventScroll: true });
+  });
+}
+function closeLightbox() {
+  if (lightbox.classList.contains('hidden')) return;
+  lightbox.classList.remove('is-open');
+  lightbox.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  setTimeout(() => lightbox.classList.add('hidden'), 150);
+  if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+}
+$('#lb-close').addEventListener('click', closeLightbox);
+lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+$('#open-viewer').addEventListener('click', () => openLightbox(activeImage));
+
+/* sizes / colours / qty */
+function selectSize(size) {
+  selectedSize = size;
+  $$('#pdp-sizes .size-btn').forEach(b => b.classList.toggle('is-active', b.dataset.size === size));
+}
+function selectColor(index) {
+  const color = product.colors[index];
+  selectedColor = color.name;
+  $('#pdp-color-name').textContent = color.name;
+  $$('#pdp-colors .swatch').forEach((b, i) => b.classList.toggle('is-active', i === index));
+}
+function setQty(next) {
+  const max = product ? Math.max(1, product.stock) : 1;
+  qty = Math.max(1, Math.min(max, next));
+  $('#qty-value').textContent = qty;
+}
+
+/* render */
+function renderProduct() {
+  $('#pdp-main').classList.remove('hidden');
+  $('#pdp-notfound').classList.add('hidden');
+  document.title = product.title + ' — VOLT SUPPLY';
+
+  $('#crumb-cat').textContent = CATEGORY_LABELS[product.cat] || 'Shop';
+  $('#crumb-title').textContent = product.title;
+
+  galleryImages = [product.img, product.img + '&crop=entropy', product.img + '&crop=edges'];
+  $$('.gallery-thumb').forEach((btn, i) => {
+    const im = btn.querySelector('img');
+    im.src = galleryImages[i];
+    im.alt = '';
+  });
+
+  const main = $('#pdp-img');
+  main.src = galleryImages[0];
+  main.alt = product.title;
+
+  const badge = $('#pdp-badge');
+  if (product.badge) {
+    badge.textContent = product.badge;
+    badge.classList.remove('hidden');
+    badge.className = 'absolute left-3 top-3 border-2 border-ink px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-[0.12em] ' +
+      (product.badge === 'NEW' ? 'bg-volt text-ink' : product.badge.startsWith('-') ? 'bg-sale text-white' : 'bg-ink text-volt');
+  }
+
+  $('#pdp-brand').textContent = product.brand + ' / ' + (CATEGORY_LABELS[product.cat] || 'Drop 03');
+  $('#pdp-title').textContent = product.title;
+  $('#pdp-rating').textContent = product.rating;
+  $('#pdp-reviews').textContent = product.reviews + ' reviews';
+  $('#pdp-price').textContent = money(product.price);
+  $('#pdp-old').textContent = product.old ? money(product.old) : '';
+  $('#pdp-off').textContent = product.old ? 'Save ' + Math.round((1 - product.price / product.old) * 100) + '%' : '';
+  $('#pdp-off').classList.toggle('hidden', !product.old);
+  $('#pdp-desc').textContent = product.desc;
+  $('#pdp-long-desc').textContent = product.desc + ' ' + 'Every piece is checked against the size chart before it leaves the studio in Banani. If you are between sizes, size up for an oversized fit.';
+
+  const stock = $('#pdp-stock');
+  if (product.stock <= 5) { stock.textContent = 'Only ' + product.stock + ' left'; stock.className = 'ml-auto border-2 border-ink bg-sale px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-[0.1em] text-white'; }
+  else if (product.stock <= 15) { stock.textContent = 'Low stock'; stock.className = 'ml-auto border-2 border-ink bg-volt px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-[0.1em]'; }
+  else { stock.textContent = 'In stock'; stock.className = 'ml-auto border-2 border-ink px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-[0.1em]'; }
+
+  const d = new Date();
+  d.setDate(d.getDate() + (product.days || 2));
+  $('#pdp-date').textContent = d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+
+  if (product.sizes && product.sizes.length) {
+    $('#pdp-sizes-wrap').classList.remove('hidden');
+    $('#pdp-sizes').innerHTML = product.sizes.map(s =>
+      `<button type="button" data-size="${s}" class="size-btn min-w-[46px] border-2 border-ink bg-white px-3 py-2 font-mono text-[10px] font-bold uppercase tracking-[0.06em] transition hover:bg-volt">${s}</button>`
+    ).join('');
+    selectSize(product.sizes[0]);
+    $('#pdp-sizes').addEventListener('click', e => {
+      const btn = e.target.closest('[data-size]');
+      if (btn) selectSize(btn.dataset.size);
+    });
+  }
+
+  if (product.colors && product.colors.length) {
+    $('#pdp-colors-wrap').classList.remove('hidden');
+    $('#pdp-colors').innerHTML = product.colors.map((c, i) =>
+      `<button type="button" data-color="${i}" aria-pressed="${i === 0}" aria-label="${c.name}" title="${c.name}" class="swatch grid h-9 w-9 place-items-center border-2 border-ink bg-white"><span class="block h-6 w-6" style="background:${c.hex}"></span></button>`
+    ).join('');
+    selectColor(0);
+    $('#pdp-colors').addEventListener('click', e => {
+      const btn = e.target.closest('[data-color]');
+      if (btn) selectColor(Number(btn.dataset.color));
+    });
+  }
+
+  $('#pdp-highlights').innerHTML = product.highlights.map(h =>
+    `<li class="flex items-start gap-2.5"><span class="mt-[7px] h-1.5 w-1.5 shrink-0 bg-ink"></span><span>${h}</span></li>`
+  ).join('');
+
+  const glance = [
+    ['Brand', product.brand],
+    ['Category', CATEGORY_LABELS[product.cat] || 'Shop'],
+    ['In stock', product.stock + ' units'],
+    ['Delivery', 'From ' + $('#pdp-date').textContent],
+    ['Exchange', '7 days']
+  ];
+  $('#pdp-glance').innerHTML = glance.map(([k, v]) =>
+    `<div class="flex items-start justify-between gap-3 border-b-2 border-ink/10 pb-2 last:border-0 last:pb-0"><dt class="text-muted">${k}</dt><dd class="text-right font-semibold">${v}</dd></div>`
+  ).join('');
+
+  $('#pdp-specs').innerHTML = Object.entries(product.specs).map(([k, v], i) =>
+    `<tr class="${i % 2 ? 'bg-paper' : 'bg-white'} border-b-2 border-ink/10 last:border-0">
+      <th scope="row" class="w-[46%] px-4 py-2.5 text-left font-mono text-[9px] font-semibold uppercase tracking-[0.08em] text-muted">${k}</th>
+      <td class="px-4 py-2.5 text-[12px]">${v}</td>
+    </tr>`
+  ).join('');
+
+  $('#tab-review-count').textContent = '(' + product.reviews + ')';
+  $('#rev-score').textContent = product.rating;
+  $('#rev-count').textContent = product.reviews + ' verified reviews';
+
+  const reviews = [
+    { title: 'Fits exactly as described', body: 'Took my usual size and the fit is right. Fabric is heavier than the high street version and the stitching is clean.', name: 'Rafiul H.', city: 'Dhaka', img: 'https://i.pravatar.cc/64?img=12', when: '3d ago', stars: 5 },
+    { title: 'Worth the wait', body: 'Courier to Chattogram took three days. Packaging was tight and the piece had no marks. Would order again.', name: 'Nusrat J.', city: 'Chattogram', img: 'https://i.pravatar.cc/64?img=47', when: '1w ago', stars: 4 },
+    { title: 'True to the photos', body: 'Colour is the same as the listing, no surprises. The size guide on the product page was accurate for me.', name: 'Tanvir A.', city: 'Sylhet', img: 'https://i.pravatar.cc/64?img=26', when: '2w ago', stars: 5 }
+  ];
+  $('#pdp-review-list').innerHTML = reviews.map(r => `
+    <article class="border-2 border-ink bg-white p-4">
+      <div class="flex gap-0.5">
+        ${Array.from({ length: 5 }, (_, i) => `<i data-lucide="star" class="h-3.5 w-3.5 ${i < r.stars ? 'fill-current' : 'text-ink/20'}"></i>`).join('')}
+      </div>
+      <h3 class="mt-2 font-display text-[16px] uppercase leading-tight">${r.title}</h3>
+      <p class="mt-1.5 text-[11.5px] leading-relaxed text-ink/70">${r.body}</p>
+      <div class="mt-3 flex items-center justify-between border-t-2 border-ink pt-2.5">
+        <div class="flex items-center gap-2">
+          <img src="${r.img}" alt="" class="h-7 w-7 border-2 border-ink object-cover">
+          <div>
+            <p class="font-mono text-[8.5px] font-semibold uppercase tracking-[0.08em]">${r.name}</p>
+            <p class="font-mono text-[7.5px] uppercase tracking-[0.08em] text-muted">${r.city} / verified</p>
+          </div>
+        </div>
+        <span class="font-mono text-[7.5px] uppercase text-muted">${r.when}</span>
+      </div>
+    </article>`).join('');
+
+  const related = window.PRODUCTS
+    .filter(p => p.id !== product.id && p.cat === product.cat)
+    .concat(window.PRODUCTS.filter(p => p.id !== product.id && p.cat !== product.cat))
+    .slice(0, 4);
+
+  $('#related-grid').innerHTML = related.map(p => `
+    <article class="group flex flex-col border-2 border-ink bg-white transition hover:-translate-x-[3px] hover:-translate-y-[3px] hover:shadow-[6px_6px_0_0_#0A0A0A]">
+      <div class="relative overflow-hidden border-b-2 border-ink bg-smoke">
+        <a href="/product?id=${p.id}" class="block aspect-[4/5]" aria-label="View ${p.title}">
+          <img src="${p.img}" alt="${p.title}" loading="lazy" class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.04]">
+        </a>
+        <button type="button" data-wish="${p.id}" aria-pressed="false" aria-label="Save ${p.title}" class="absolute right-2 top-2 grid h-8 w-8 place-items-center border-2 border-ink bg-white transition hover:bg-volt">
+          <i data-lucide="heart" class="h-3.5 w-3.5"></i>
+        </button>
+      </div>
+      <div class="flex flex-1 flex-col p-2.5">
+        <p class="font-mono text-[7.5px] uppercase tracking-[0.16em] text-muted">${p.brand} / ${CATEGORY_LABELS[p.cat] || 'Drop'}</p>
+        <h3 class="mt-1 text-[11px] font-semibold uppercase leading-tight tracking-[0.04em]"><a href="/product?id=${p.id}" class="hover:underline">${p.title}</a></h3>
+        <div class="mt-1.5 flex items-baseline gap-2 font-mono">
+          <span class="text-[12px] font-semibold">${money(p.price)}</span>
+          ${p.old ? `<span class="text-[9px] text-muted line-through">${money(p.old)}</span>` : ''}
+        </div>
+        <div class="mt-auto pt-2.5">
+          <button type="button" data-add="${p.id}" aria-label="Add ${p.title} to bag" class="add-btn w-full border-2 border-ink bg-ink py-2 font-mono text-[8px] font-bold uppercase tracking-[0.14em] text-volt transition hover:bg-volt hover:text-ink">Add to bag</button>
+        </div>
+      </div>
+    </article>`).join('');
+
+  window.Shopkhana.syncWish();
+  lucide.createIcons();
+}
+
+/* gallery + tabs */
+$$('.gallery-thumb').forEach((btn, i) => {
+  btn.addEventListener('click', () => {
+    activeImage = i;
+    $('#pdp-img').src = galleryImages[i];
+    $$('.gallery-thumb').forEach((b, idx) => {
+      b.classList.toggle('border-ink', idx === i);
+      b.classList.toggle('border-ink/30', idx !== i);
+    });
+  });
+});
+
+$$('[data-tab]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    $$('[data-tab]').forEach(b => {
+      b.setAttribute('aria-selected', 'false');
+      b.classList.add('text-muted');
+    });
+    btn.setAttribute('aria-selected', 'true');
+    btn.classList.remove('text-muted');
+    ['tab-details', 'tab-specs', 'tab-reviews', 'tab-ship'].forEach(id => {
+      document.getElementById(id).classList.toggle('hidden', id !== btn.dataset.tab);
+    });
+    lucide.createIcons();
+  });
+});
+
+/* buy */
+$('#qty-dec').addEventListener('click', () => setQty(qty - 1));
+$('#qty-inc').addEventListener('click', () => setQty(qty + 1));
+$('#add-to-bag').addEventListener('click', () => {
+  window.Shopkhana.add(product.id, qty);
+  openCart();
+});
+$('#buy-now').addEventListener('click', () => {
+  window.Shopkhana.add(product.id, qty);
+  openCart();
+});
+$('#pdp-write-review').addEventListener('click', () => toast('Reviews open after a delivered order'));
+
+$('#newsletter-form') && $('#newsletter-form').addEventListener('submit', e => {
+  e.preventDefault();
+  toast('You are on the list.');
+  e.target.reset();
+});
+
+/* boot */
+if (product) {
+  renderProduct();
+  setQty(1);
+  window.Shopkhana.renderCartUI();
+} else {
+  $('#pdp-notfound').classList.remove('hidden');
+  $('#pdp-main').classList.add('hidden');
+  document.title = 'Piece not found — VOLT SUPPLY';
+  lucide.createIcons();
+}
+</script>
+
+
+
+</BaseLayout>

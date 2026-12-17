@@ -1,0 +1,39 @@
+{
+  "links": [
+    {
+      "text": "Home",
+      "href": "/",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Privacy policy",
+      "href": "/privacy-policy",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Product",
+      "href": "/product",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Terms conditions",
+      "href": "/terms-conditions",
+      "target": null,
+      "rel": null,
+      "title": null
+    }
+  ],
+  "cta": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

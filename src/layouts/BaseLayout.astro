@@ -1,0 +1,82 @@
+---
+/** Every page uses this layout. All <head> output comes from SeoHead. */
+import { fileAttrs } from '../cms/attrs';
+import { globalSeo, pageByRoute, seoFilePath, theme as themeContent } from '../cms/content';
+import { normalizeRoute, slugFromRoute } from '../cms/routes';
+import SeoHead from '../cms/SeoHead.astro';
+import Footer from './Footer.astro';
+import Header from './Header.astro';
+import globalCss from '../styles/global.css?url';
+
+interface Props {
+  route?: string;
+  /** fallback title when content/seo has none */
+  title?: string;
+  /** content file bound inside <main> (code pages); block pages set it automatically */
+  file?: string;
+  noindex?: boolean;
+  /** no header and footer */
+  bare?: boolean;
+  /** a migrated theme page: it has its own header, footer, main and stylesheets */
+  theme?: { lang?: string; htmlAttrs?: Record<string, string>; bodyAttrs?: Record<string, string>; styles?: string[]; channels?: { selector: string; vars: Record<string, string> } };
+}
+
+const { title, noindex, bare = false, theme } = Astro.props;
+const route = normalizeRoute(Astro.props.route ?? Astro.url.pathname);
+const page = pageByRoute(route);
+const contentFile = Astro.props.file ?? page?.file;
+/** For themes that write rgb(var(--x)): theme.json hex colours become "r g b" channels. */
+const channelCss = ({ selector, vars }: { selector: string; vars: Record<string, string> }) => {
+  const declarations = Object.entries(vars).flatMap(([name, token]) => {
+    const match = /^#([0-9a-f]{6})$/i.exec(themeContent.colors[token as keyof typeof themeContent.colors]?.trim() ?? '');
+    const value = match && [0, 2, 4].map((i) => parseInt(match[1]!.slice(i, i + 2), 16)).join(' ');
+    return value ? [`--${name}:${value}`] : [];
+  });
+  return `${selector}{${declarations.join(';')}}`;
+};
+const lang = (globalSeo.locale || 'en').replace('_', '-');
+---
+
+<!doctype html>
+<html {...theme?.htmlAttrs} lang={theme?.lang ?? lang}>
+  <head>
+    <SeoHead route={route} title={title} noindex={noindex} />
+    {!theme && <link rel="stylesheet" href={globalCss} />}
+    <slot name="head" />
+    {theme?.styles?.map((href) => <link rel="stylesheet" href={href} />)}
+    {theme?.channels && <style is:inline set:html={channelCss(theme.channels)} />}
+  </head>
+  <body {...theme?.bodyAttrs} data-cms-page-file={page?.file} data-cms-seo-file={seoFilePath(slugFromRoute(route))}>
+    {
+      theme ? (
+        <div class="contents" {...(contentFile ? fileAttrs(contentFile) : {})}>
+          <slot />
+        </div>
+      ) : (
+        <Fragment>
+          <a href="#content" class="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:rounded-theme focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-contrast">
+            Skip to content
+          </a>
+          {!bare && <Header route={route} />}
+          <main id="content" {...(contentFile ? fileAttrs(contentFile) : {})}>
+            <slot />
+          </main>
+          {!bare && <Footer />}
+        </Fragment>
+      )
+    }
+    <script>
+      // The edit runtime is downloaded only inside the CMS editor iframe.
+      try {
+        const flag = new URLSearchParams(location.search).get('cms-edit');
+        if (flag === '0') sessionStorage.removeItem('cms-edit');
+        else if (flag === '1') sessionStorage.setItem('cms-edit', '1');
+        if (window.parent !== window && sessionStorage.getItem('cms-edit') === '1') {
+          import('../cms/edit-mode/index').then((editor) => editor.start());
+        }
+      } catch {
+        /* storage blocked: no edit mode */
+      }
+    </script>
+  </body>
+</html>

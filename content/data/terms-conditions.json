@@ -1,0 +1,276 @@
+{
+  "link1": {
+    "text": "Skip to terms",
+    "href": "#doc",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "VOLT",
+  "text2": "Supply Co.",
+  "text3": "Dhaka",
+  "link2": {
+    "text": "Shop",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Privacy",
+    "href": "/privacy-policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Terms",
+    "href": "/terms-conditions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Back",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Legal / 02",
+  "text5": "Terms and conditions",
+  "text6": "Last updated 13 November 2026",
+  "text7": "Index",
+  "link6": {
+    "text": "01 / Orders",
+    "href": "#orders",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "02 / Prices",
+    "href": "#prices",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "03 / Delivery",
+    "href": "#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "04 / Payment",
+    "href": "#payment",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "05 / Exchange",
+    "href": "#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "06 / Warranty",
+    "href": "#warranty",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "07 / Product info",
+    "href": "#product-information",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "08 / Cancellation",
+    "href": "#cancellation",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "09 / Liability",
+    "href": "#liability",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "10 / Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "These terms apply when you order from VOLT SUPPLY. They are written to be readable. If something is unclear, message us before you order and we will explain it.",
+  "text9": "Delivery",
+  "text10": "৳60 Dhaka / ৳120 outside",
+  "text11": "Exchange",
+  "text12": "7 days for size",
+  "text13": "Payment",
+  "text14": "COD / bKash / Nagad",
+  "text15": "Index",
+  "link16": {
+    "text": "01 / Orders",
+    "href": "#orders",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "02 / Prices",
+    "href": "#prices",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "03 / Delivery",
+    "href": "#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "04 / Payment",
+    "href": "#payment",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "05 / Exchange",
+    "href": "#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "06 / Warranty",
+    "href": "#warranty",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "07 / Product info",
+    "href": "#product-information",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "08 / Cancellation",
+    "href": "#cancellation",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "09 / Liability",
+    "href": "#liability",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "10 / Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text16": "01 / Orders",
+  "text17": "Sending the checkout form does not finish a contract. It sends your order to us on WhatsApp. We check stock, then reply to confirm the pieces, the delivery charge and the date.",
+  "text18": "We may decline an order if a piece sold out, the address or phone number is incomplete, a price was listed by mistake, or we cannot reach you.",
+  "text19": "Unconfirmed orders are never dispatched.",
+  "text20": "02 / Prices",
+  "text21": "Prices are in Bangladeshi taka and include applicable VAT. Delivery is ৳60 inside Dhaka and ৳120 outside, added at checkout. Prices can change between drops, but the price confirmed on WhatsApp is the price that applies to your order.",
+  "text22": "03 / Delivery",
+  "text23": "Inside Dhaka: next day for orders confirmed before 2pm.",
+  "text24": "Outside Dhaka: 2 to 4 working days by courier.",
+  "text25": "Friday afternoons are short for most couriers.",
+  "text26": "Check the parcel in front of the rider and note any damage before paying.",
+  "text27": "04 / Payment",
+  "text28": "Cash on delivery, bKash or Nagad. For mobile money we share the account inside the WhatsApp thread and dispatch after the payment clears. We will never ask for your PIN, OTP or card number, and never send money to a number we have not confirmed in writing.",
+  "text29": "05 / Size exchange and returns",
+  "text30": "Seven days from delivery for a different size, as long as the piece is unworn, unwashed and tagged. We arrange the pickup inside Dhaka; outside Dhaka we share the courier cost. If the piece is faulty or the wrong item arrived, we cover the return and refund in full.",
+  "text31": "We cannot take back underwear, opened care products, or pieces damaged by use. Refunds go out within 3 working days after inspection, by bKash, Nagad or bank transfer.",
+  "text32": "06 / Warranty",
+  "text33": "Footwear and accessories carry a 90-day warranty on stitching and hardware. Apparel is covered for manufacturing faults within the 7-day exchange window. Normal wear, accidental damage and washing mistakes are not covered.",
+  "text34": "07 / Product information",
+  "text35": "We photograph every piece ourselves. Screens show colour differently, and small runs vary slightly piece to piece. Measurements are approximate. If a detail matters, message us and we will check the actual garment in the studio.",
+  "text36": "08 / Cancellation",
+  "text37": "Cancel any time before dispatch on WhatsApp. Once the parcel is with the courier you can refuse it at the door, or use the exchange process after delivery.",
+  "text38": "09 / Liability and law",
+  "text39": "We are responsible for foreseeable losses caused by us breaking these terms or failing to take reasonable care. We are not responsible for indirect losses. Nothing here limits your rights under Bangladeshi consumer law. These terms are governed by the laws of Bangladesh, with the courts of Dhaka having jurisdiction.",
+  "text40": "10 / Contact",
+  "link26": {
+    "text": "WhatsApp +880 1817 807594",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link27": {
+    "text": "hello@voltsupply.co",
+    "href": "mailto:hello@voltsupply.co",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text41": "Studio 4, Road 11, Banani, Dhaka 1213",
+  "text42": "See also",
+  "link28": {
+    "text": "privacy policy",
+    "href": "/privacy-policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "VOLT",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Privacy",
+    "href": "/privacy-policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Terms",
+    "href": "/terms-conditions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text43": "© 2026 Volt Supply Co. / Made in Dhaka"
+}

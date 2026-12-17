@@ -1,0 +1,61 @@
+# Publishes the site to GitHub Pages on every push to the live branch.
+# One-time setup: Settings > Pages > Build and deployment > Source: GitHub Actions.
+# A custom domain set under Settings > Pages is picked up automatically (the base path becomes "/").
+# Optional repository variable: CMS_ADMIN_ORIGINS, the origin(s) of the CMS admin allowed to edit visually.
+
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - id: pages
+        uses: actions/configure-pages@v6
+
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run cms:check
+
+      - run: pnpm run build
+        env:
+          PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
+          PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          PUBLIC_CMS_ADMIN_ORIGINS: ${{ vars.CMS_ADMIN_ORIGINS }}
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

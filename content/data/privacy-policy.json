@@ -1,0 +1,275 @@
+{
+  "link1": {
+    "text": "Skip to policy",
+    "href": "#doc",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "VOLT",
+  "text2": "Supply Co.",
+  "text3": "Dhaka",
+  "link2": {
+    "text": "Shop",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Privacy",
+    "href": "/privacy-policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Terms",
+    "href": "/terms-conditions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Back",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Legal / 01",
+  "text5": "Privacy policy",
+  "text6": "Last updated 13 November 2026",
+  "text7": "Index",
+  "link6": {
+    "text": "01 / What we collect",
+    "href": "#collect",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "02 / How we use it",
+    "href": "#use",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "03 / Browser storage",
+    "href": "#browser",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "04 / WhatsApp orders",
+    "href": "#whatsapp",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "05 / Sharing",
+    "href": "#sharing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "06 / Retention",
+    "href": "#retention",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "07 / Your choices",
+    "href": "#rights",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "08 / Security",
+    "href": "#security",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "09 / Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "This page explains what VOLT SUPPLY collects when you browse or order, and what happens to it. We keep it short because we only collect what a parcel needs.",
+  "text9": "Index",
+  "link15": {
+    "text": "01 / What we collect",
+    "href": "#collect",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "02 / How we use it",
+    "href": "#use",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "03 / Browser storage",
+    "href": "#browser",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "04 / WhatsApp orders",
+    "href": "#whatsapp",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "05 / Sharing",
+    "href": "#sharing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "06 / Retention",
+    "href": "#retention",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "07 / Your choices",
+    "href": "#rights",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "08 / Security",
+    "href": "#security",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "09 / Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "01 / What we collect",
+  "text11": "Name, phone number and email if you give one.",
+  "text12": "Delivery address, area, district, postcode and any rider note.",
+  "text13": "Order details: pieces, sizes, quantities, prices, delivery area and payment method.",
+  "text14": "Messages you send us on WhatsApp or email.",
+  "text15": "We never ask for card numbers, PINs or one time codes. If someone asks in our name, message us before you reply.",
+  "text16": "02 / How we use it",
+  "text17": "To pack and deliver your order, confirm stock on WhatsApp, handle exchanges, answer questions and keep the records the law asks for. We do not sell your details and we do not run ad profiles on this site.",
+  "text18": "03 / Browser storage",
+  "text19": "This shop has no customer database. Your bag, saved items, addresses and order history live in localStorage on your own device and are not uploaded anywhere. Clearing this site's data removes them. You can delete a saved address inside the checkout screen.",
+  "text20": "04 / WhatsApp orders",
+  "text21": "Tapping \"Send order on WhatsApp\" opens WhatsApp with your order already written. Nothing is sent until you press send there. WhatsApp is run by Meta and covered by",
+  "link24": {
+    "text": "their privacy policy",
+    "href": "https://www.whatsapp.com/legal/privacy-policy",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text22": ". We use what you send only to run the order.",
+  "text23": "05 / Sharing",
+  "text24": "Couriers get the name, phone and address needed to hand over the parcel. bKash and Nagad handle transfers inside their own apps. Authorities only where the law requires it.",
+  "text25": "06 / Retention",
+  "text26": "Order records are kept for up to 24 months for exchanges and accounting. WhatsApp threads are kept for up to 12 months after the order closes. Browser data stays until you clear it.",
+  "text27": "07 / Your choices",
+  "text28": "Ask us for a copy of what we hold, ask for a correction, or ask us to delete it. WhatsApp",
+  "link25": {
+    "text": "+880 1817 807594",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text29": "or email",
+  "link26": {
+    "text": "hello@voltsupply.co",
+    "href": "mailto:hello@voltsupply.co",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text30": "08 / Security",
+  "text31": "This site does not take or store card payments. Order access is limited to the people who pack, deliver and answer WhatsApp. No system is perfect, so we keep the data we hold to the minimum.",
+  "text32": "09 / Contact",
+  "link27": {
+    "text": "WhatsApp +880 1817 807594",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link28": {
+    "text": "hello@voltsupply.co",
+    "href": "mailto:hello@voltsupply.co",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text33": "Studio 4, Road 11, Banani, Dhaka 1213",
+  "text34": "See also",
+  "link29": {
+    "text": "terms and conditions",
+    "href": "/terms-conditions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "VOLT",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Privacy",
+    "href": "/privacy-policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Terms",
+    "href": "/terms-conditions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text35": "© 2026 Volt Supply Co. / Made in Dhaka"
+}

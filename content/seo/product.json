@@ -1,0 +1,23 @@
+{
+  "title": "Product — VOLT SUPPLY",
+  "description": "Product details, sizing and delivery for VOLT SUPPLY pieces.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": []
+}

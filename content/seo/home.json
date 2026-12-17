@@ -1,0 +1,23 @@
+{
+  "title": "VOLT SUPPLY — Streetwear for the restless",
+  "description": "VOLT SUPPLY is a Dhaka streetwear label. Heavyweight basics, limited footwear and small runs. Cash on delivery nationwide.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": []
+}

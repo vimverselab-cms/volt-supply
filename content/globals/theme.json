@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#4f46e5",
+    "primaryContrast": "#ffffff",
+    "background": "#F2F2EF",
+    "surface": "#f6f7fb",
+    "surfaceAlt": "#eceef6",
+    "text": "#0A0A0A",
+    "muted": "#6E6E68",
+    "border": "#0A0A0A"
+  },
+  "fonts": {
+    "heading": "'Anton', Impact, sans-serif",
+    "body": "'Archivo', ui-sans-serif, system-ui, sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

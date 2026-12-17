@@ -1,0 +1,70 @@
+/* Makes content/globals/theme.json (editable in the CMS) drive this theme's default palette. */
+html:root:not(.dark):not([data-theme='dark']) {
+  --color-paper: var(--theme-color-background);
+  --color-ink: var(--theme-color-text);
+  --color-muted: var(--theme-color-muted);
+  --color-line: var(--theme-color-border);
+}
+:root {
+  --cms-text: var(--theme-color-text);
+  --cms-muted: var(--theme-color-muted);
+  --cms-primary: var(--theme-color-primary);
+  --cms-primary-contrast: var(--theme-color-primary-contrast);
+}
+.cms-text-left {
+  text-align: left;
+}
+.cms-text-center {
+  text-align: center;
+}
+.cms-text-right {
+  text-align: right;
+}
+
+.cms-color-default {
+  color: var(--cms-text);
+}
+.cms-color-muted {
+  color: var(--cms-muted);
+}
+.cms-color-primary {
+  color: var(--cms-primary);
+}
+.cms-color-contrast {
+  color: var(--cms-primary-contrast);
+}
+
+.cms-size-sm {
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.cms-size-base {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.cms-size-lg {
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+.cms-size-xl {
+  font-size: 1.25rem;
+  line-height: 1.55;
+}
+.cms-size-2xl {
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+.cms-size-3xl {
+  font-size: 1.875rem;
+  line-height: 1.25;
+}
+
+.cms-weight-normal {
+  font-weight: 400;
+}
+.cms-weight-medium {
+  font-weight: 500;
+}
+.cms-weight-bold {
+  font-weight: 700;
+}
