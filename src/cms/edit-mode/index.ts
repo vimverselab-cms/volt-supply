@@ -7,6 +7,7 @@ import { createInline } from './inline.ts';
 import { applyPage, context, insertSection, loadTemplates, moveSection, removeSection } from './insert.ts';
 import { createOverlay } from './overlay.ts';
 import { applyFile, fileOf, findBound, patch, patchAttrs, patchElementStyle, patchSectionStyle, sectionById, sectionOf, textOf } from './patch.ts';
+import { adminOrigins } from '../admin-origins.ts';
 
 interface Binding {
   file: string | null;
@@ -21,18 +22,8 @@ interface Crumb {
   path: string | null;
 }
 
-const LOCAL_ORIGINS = ['http://localhost:8000', 'http://127.0.0.1:8000'];
-
 function allowedOrigins(): Set<string> {
-  const configured = (import.meta.env.PUBLIC_CMS_ADMIN_ORIGINS ?? '').split(',');
-  const origins = [...configured, ...LOCAL_ORIGINS].flatMap((value) => {
-    try {
-      return value.trim() ? [new URL(value.trim()).origin] : [];
-    } catch {
-      return [];
-    }
-  });
-  return new Set(origins);
+  return new Set(adminOrigins(import.meta.env.PUBLIC_CMS_ADMIN_ORIGINS));
 }
 
 const bindingOf = (el: Element): Binding => ({

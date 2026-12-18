@@ -20,7 +20,8 @@ each host's documentation, not tested on the hosts). With none the build still s
 URLs stay root-relative. `cms.config.json` keeps `"siteUrl": ""` when empty.
 
 Environment (all optional): `PUBLIC_SITE_URL` overrides `cms.config.json`'s `siteUrl`;
-`PUBLIC_CMS_ADMIN_ORIGINS` lists the admin origins allowed to edit (comma separated).
+`PUBLIC_CMS_ADMIN_ORIGINS` lists the admin origins allowed to edit (comma separated). Not set, it is
+`https://8000.syedamirali.me` and `https://cms.vimverselab.com`; a list replaces them and `none` allows no admin (`src/cms/admin-origins.ts`).
 In GitHub Actions they come from the repository variables `SITE_URL` and `CMS_ADMIN_ORIGINS`.
 
 `.github/workflows/ci.yml` (runs `cms:check` and a test build) is optional: the CMS can delete and restore it
@@ -49,8 +50,8 @@ canonical, robots, icon, og, twitter, site `head[]`, page `head[]`, JSON-LD, the
 
 The runtime (`src/cms/edit-mode/`) is downloaded only when the page is inside an iframe and
 was opened with `?cms-edit=1` (remembered for the tab; `?cms-edit=0` clears it). It accepts
-messages only from the parent window on an allowed origin: `PUBLIC_CMS_ADMIN_ORIGINS`,
-`http://localhost:8000`, `http://127.0.0.1:8000`.
+messages only from the parent window on an allowed origin: the admin origins (`PUBLIC_CMS_ADMIN_ORIGINS`, or its
+defaults), `http://localhost:8000` and `http://127.0.0.1:8000`.
 
 Try it with the harness: `pnpm run build && pnpm run preview -- --port 8000`, then open
 `http://localhost:8000/_cms/harness.html`.

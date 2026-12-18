@@ -42,7 +42,7 @@ The workflow `.github/workflows/pages.yml` publishes the site on every push to `
 | Variable | Value |
 |---|---|
 | `PUBLIC_SITE_URL` | your address, for example `https://www.example.com` |
-| `PUBLIC_CMS_ADMIN_ORIGINS` | the address of your CMS admin, needed for visual editing |
+| `PUBLIC_CMS_ADMIN_ORIGINS` | optional. The CMS admin addresses allowed to edit visually. Not set, `https://8000.syedamirali.me` and `https://cms.vimverselab.com` are allowed. Set your own list to replace them, or `none` to allow no admin |
 
 ## 4. Custom domain
 
@@ -51,6 +51,16 @@ The workflow `.github/workflows/pages.yml` publishes the site on every push to `
    `CNAME` for `www`). Vercel issues the HTTPS certificate when they resolve.
 3. In the CMS open **Settings → Live address** and enter the same address. Redeploy if you changed
    `PUBLIC_SITE_URL`.
+
+### Which CMS admins may edit the site
+
+The visual editor only answers a CMS admin whose address is on a list. By default that list is
+`https://8000.syedamirali.me` and `https://cms.vimverselab.com`. Change it with the variable
+`PUBLIC_CMS_ADMIN_ORIGINS` (comma-separated, replaces the defaults) or switch it off with `none`:
+
+- GitHub Pages: repository **Settings → Secrets and variables → Actions → Variables**, name `CMS_ADMIN_ORIGINS`.
+- Vercel: **Settings → Environment Variables**, name `PUBLIC_CMS_ADMIN_ORIGINS`.
+- Locally: `.env`, see `.env.example`.
 
 ## Edit the content
 
